@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5EFE6;
+    color: #4B3025;
+    text-align: center;
+}
+
+header {
+    background-color: #6F4E37;
+    color: white;
+   
+}
+
+nav {
+    background-color: #DCC7AA;
+}
+
+nav a {
+    color: #4B3025;
+}
+
+
+
+input {
+    width: 90%;
+}
+
+label {
+    text-align: right;
+}
+
+button {
+    background-color: #6F4E37;
+    color: white;
+}
+footer {
+    background-color: #6F4E37;
+    color: white;
+}
